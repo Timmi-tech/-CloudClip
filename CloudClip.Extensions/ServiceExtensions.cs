@@ -50,7 +50,7 @@ namespace StreamNest.Extensions
             {
                 options.AddPolicy("CorsPolicy", builder =>
                 {
-                    builder.WithOrigins("https://clipcloud-gamma.vercel.app","http://localhost:3001", "http://localhost:3000" )
+                    builder.WithOrigins("https://clipcloud-gamma.vercel.app","http://localhost:3001", "http://localhost:3000", "https://cloudclipfrontend-dxfvd2dfddd3hcch.canadacentral-01.azurewebsites.net" )
                            .AllowAnyMethod()
                            .AllowAnyHeader()
                           .AllowCredentials();
